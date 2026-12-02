@@ -1,0 +1,4 @@
+La somme est : 7
+x = 0, y = 0
+x = 0, y = 0
+Meme instance : true
